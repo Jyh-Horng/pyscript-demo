@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>聚餐分帳</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css">
+  <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 24px 16px; background: #f3f6f4; color: #1d2b25; font-family: "Microsoft JhengHei", "PingFang TC", sans-serif; }
+    main { max-width: 420px; margin: 0 auto; }
+    h1 { margin: 0 0 20px; font-size: 28px; }
+    label { display: block; margin-bottom: 16px; font-size: 16px; }
+    input { display: block; width: 100%; margin-top: 6px; padding: 12px; font-size: 18px; border: 1px solid #8aa399; border-radius: 8px; background: #fff; color: inherit; }
+    button { width: 100%; padding: 14px; font-size: 18px; border: 0; border-radius: 8px; background: #1f6b4f; color: #fff; }
+    button:disabled { background: #6b7d75; }
+    #result { min-height: 32px; margin: 20px 0 8px; font-size: 22px; font-weight: bold; }
+    .note { margin: 4px 0; font-size: 14px; color: #4a5c54; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>聚餐分帳</h1>
+    <label>總金額（元）<input id="total" type="number" inputmode="numeric" min="1" value="1000"></label>
+    <label>人數<input id="people" type="number" inputmode="numeric" min="1" value="3"></label>
+    <button id="calculate" disabled>載入中…</button>
+    <p id="result" aria-live="polite"></p>
+    <p class="note">上次結果：<span id="last">無</span></p>
+    <p class="note" id="status"></p>
+  </main>
+  <script type="mpy" src="./main.py"></script>
+</body>
+</html>
